@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Pawrent</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #fafaf8;
+      color: #1a1a1a;
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    header {
+      background: #f5a623;
+      color: #fff;
+      text-align: center;
+      padding: 48px 24px 40px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 48px auto 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-top: 40px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #f5a62333;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #444;
+      margin-top: 20px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: #333;
+    }
+
+    ul {
+      margin: 8px 0 16px 20px;
+      color: #333;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    a { color: #e07b00; }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e8e8e4;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .tag-local  { background: #e8f5e9; color: #2e7d32; }
+    .tag-cloud  { background: #e3f2fd; color: #1565c0; }
+    .tag-third  { background: #fce4ec; color: #ad1457; }
+
+    .updated {
+      font-size: 0.85rem;
+      color: #888;
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.85rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 Pawrent – Privacy Policy</h1>
+  <p class="updated">Effective date: April 9, 2026 &nbsp;·&nbsp; Last updated: April 9, 2026</p>
+</header>
+
+<main>
+
+  <p style="margin-top:24px;">
+    Pawrent ("we", "our", or "us") is a cat care app that helps you track tasks, reminders, journal entries, and health information for your cat. This Privacy Policy explains what data the app collects, how it is stored and used, and what choices you have.
+  </p>
+
+  <p>
+    By using Pawrent, you agree to this policy. If you do not agree, please do not use the app.
+  </p>
+
+  <!-- 1. What we collect -->
+  <h2>1. What Data We Collect</h2>
+
+  <div class="card">
+    <span class="tag tag-local">Stored locally on your device</span>
+    <h3>Cat Profile</h3>
+    <p>When you create a cat profile, the following information is saved on your device and synced to our cloud database:</p>
+    <ul>
+      <li>Cat name, breed, date of birth, weight, and sex</li>
+      <li>Veterinarian name, clinic, phone number, and email address</li>
+      <li>Cat profile photo (stored locally on your device only; not uploaded to our servers)</li>
+    </ul>
+
+    <h3>Journal Entries</h3>
+    <p>Text entries you write about your cat's health, mood, or daily observations are saved locally on your device and synced to our cloud database.</p>
+
+    <h3>Reminders &amp; Tasks</h3>
+    <p>Reminder schedules (feeding, medications, vet visits, etc.) and their completion records are stored locally and synced to our cloud database.</p>
+
+    <h3>Onboarding Status</h3>
+    <p>A flag indicating whether you have completed the initial onboarding flow is stored locally using AsyncStorage. No personal information is included.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag tag-cloud">Synced to cloud</span>
+    <h3>Anonymous Account (Supabase)</h3>
+    <p>
+      Pawrent does <strong>not</strong> require you to create an account or provide an email address or password. Instead, we automatically create an anonymous session using Supabase's anonymous authentication. This session is associated with a randomly generated user ID (UUID) that is not linked to any personally identifiable information you provide.
+    </p>
+    <p>
+      Your cat profile, journal entries, reminders, and task data are stored in our Supabase cloud database under this anonymous user ID so that they can persist if you reinstall the app (in a future version). All database access is protected by Row-Level Security (RLS) policies that prevent any user from accessing another user's data.
+    </p>
+    <p>Supabase may process data in the United States. For more information, see the <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag tag-third">Third-party service</span>
+    <h3>Push Notifications (Expo / Apple / Google)</h3>
+    <p>
+      If you grant notification permission, Pawrent registers your device for push notifications. This requires transmitting your device's push token to Expo's push notification service. The token is used solely to deliver reminders you have configured and is not shared with any other third party.
+    </p>
+    <p>
+      Push notifications are delivered via Apple Push Notification service (APNs) on iOS and Google Firebase Cloud Messaging (FCM) on Android. You can withdraw notification permission at any time in your device's Settings.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag tag-third">Third-party service</span>
+    <h3>Analytics (PostHog)</h3>
+    <p>
+      We use PostHog to collect <strong>anonymous</strong> usage analytics. The events we track are limited to product interactions and do not include any personally identifiable information or the content of your journal entries. Events include:
+    </p>
+    <ul>
+      <li><code>onboarding_started</code></li>
+      <li><code>onboarding_completed</code> (cat name recorded)</li>
+      <li><code>onboarding_notifications_enabled</code> / <code>onboarding_notifications_skipped</code></li>
+      <li><code>task_completed</code> / <code>task_undone</code> (task ID only)</li>
+      <li><code>daily_tasks_all_done</code> (streak count)</li>
+      <li><code>journal_exported_to_pdf</code> (entry count only)</li>
+    </ul>
+    <p>
+      Users are identified in PostHog by their anonymous Supabase user ID (UUID). PostHog does not receive your cat's name, vet information, journal text, or any other personal content. For more information, see the <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a>.
+    </p>
+  </div>
+
+  <div class="card">
+    <span class="tag tag-third">Third-party service</span>
+    <h3>Crash Reporting (Sentry)</h3>
+    <p>
+      Pawrent uses Sentry to automatically detect and report app crashes and errors. Sentry may collect:
+    </p>
+    <ul>
+      <li>Stack traces and error messages</li>
+      <li>Device type, operating system version, and app version</li>
+      <li>A randomly generated Sentry user identifier</li>
+    </ul>
+    <p>
+      We do not intentionally send personal information (cat name, journal text, vet details) to Sentry. Crash reports are used only to diagnose and fix software bugs. For more information, see the <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a>.
+    </p>
+  </div>
+
+  <!-- 2. Device permissions -->
+  <h2>2. Device Permissions We Request</h2>
+
+  <ul>
+    <li>
+      <strong>Photo Library</strong> – We request read access to your photo library so you can choose a photo for your cat's profile. Photos are stored locally on your device only and are not uploaded to our servers.
+    </li>
+    <li>
+      <strong>Camera</strong> – We request camera access so you can take a new photo of your cat for the profile. Photos are stored locally only.
+    </li>
+    <li>
+      <strong>Notifications</strong> – We request permission to send you local and push notifications for reminders you have set up. You can decline or revoke this permission at any time.
+    </li>
+  </ul>
+
+  <!-- 3. How we use data -->
+  <h2>3. How We Use Your Data</h2>
+
+  <p>We use the data described above exclusively to:</p>
+  <ul>
+    <li>Display and manage your cat's profile, reminders, tasks, and journal entries within the app</li>
+    <li>Send you the care reminders you have configured</li>
+    <li>Understand how the app is used in aggregate so we can improve it (PostHog)</li>
+    <li>Diagnose and fix software errors (Sentry)</li>
+  </ul>
+
+  <p>We do <strong>not</strong>:</p>
+  <ul>
+    <li>Sell your data to third parties</li>
+    <li>Use your data for advertising purposes</li>
+    <li>Share your data with any party other than the sub-processors listed in this policy (Supabase, Expo, PostHog, Sentry)</li>
+  </ul>
+
+  <!-- 4. Data retention -->
+  <h2>4. Data Retention</h2>
+
+  <p>
+    Data stored locally on your device is retained until you delete the app or clear its data. Data stored in our Supabase cloud database is retained until you request deletion (see Section 6). Anonymous session tokens may expire after a period of inactivity.
+  </p>
+
+  <!-- 5. Children -->
+  <h2>5. Children's Privacy</h2>
+
+  <p>
+    Pawrent is not directed at children under the age of 13 (or the applicable minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can delete it.
+  </p>
+
+  <!-- 6. Your rights -->
+  <h2>6. Your Rights &amp; Data Deletion</h2>
+
+  <p>
+    Because Pawrent uses anonymous sessions, there is no account to log in to. To request deletion of any data associated with your anonymous user ID, please contact us at the email address below and include a description of the data you would like removed. We will process your request within 30 days.
+  </p>
+
+  <p>
+    You can also delete all locally stored data at any time by uninstalling the app.
+  </p>
+
+  <!-- 7. Security -->
+  <h2>7. Security</h2>
+
+  <p>
+    We take reasonable technical measures to protect your data, including encrypted connections (TLS) for all network requests and Row-Level Security policies in our database. However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security.
+  </p>
+
+  <!-- 8. Changes -->
+  <h2>8. Changes to This Policy</h2>
+
+  <p>
+    We may update this Privacy Policy from time to time. We will post the updated policy at this URL with a new effective date. We encourage you to review this page periodically. Continued use of the app after changes constitutes acceptance of the updated policy.
+  </p>
+
+  <!-- 9. Contact -->
+  <h2>9. Contact Us</h2>
+
+  <p>
+    If you have questions, concerns, or requests relating to this Privacy Policy or your data, please contact us at:
+  </p>
+
+  <div class="card">
+    <strong>Pawrent</strong><br />
+    Email: <a href="mailto:hello@pawrent.app">hello@pawrent.app</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Pawrent. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
